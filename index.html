@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Q3 Skills Test</title>
+
+<style>
+body{
+    background: url("https://static.vecteezy.com/system/resources/previews/024/358/866/non_2x/yellow-pastel-color-background-illustration-eps10-vector.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container{
+    border-radius: 15px;
+    background-color: rgba(255, 244, 179, 0.9); 
+    height: auto;
+    width: auto;
+    padding: 30px;
+    color: #7a6a00; 
+    box-shadow: 1px 2px 6px 7px rgba(255, 223, 120, 0.6); 
+}
+
+#profile{
+    display: block;
+    margin: auto;
+    margin-top: -20px; 
+}
+
+#profile img{
+    width: 110px;
+    height: 110px;
+}
+
+label{
+    font-weight: 
+}
+
+h1{
+    color:#ddbd08;
+}
+
+.nav-link{
+    color: #ffcc00 !important;
+    font-weight: bold;
+}
+
+
+.btn-info{
+    background-color: #fff3b0;
+    border-color: #ffe066;
+    color: #7a6a00;
+}
+
+.btn-info:hover{
+    background-color: #ffe066;
+    border-color: #ffd43b;
+    color: #6b5e00;
+}
+
+.btn-light{
+    background-color: #fff9db;
+    color: #7a6a00;
+    border-color: #ffe066;
+}
+</style>
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" style="background-color: #f9ea7274;">
+    <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link">Home</a></li>
+                <li class="nav-item"><a class="nav-link">Fare Matrix</a></li>
+                <li class="nav-item"><a class="nav-link">Schedule</a></li>
+                <li class="nav-item"><a class="nav-link">Help</a></li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2" type="text" placeholder="Search">
+                <button class="btn btn-info" type="button" onclick="alert('Searching...')">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<br>
+
+<div class="container">
+    <div class="row">
+        <div class="col-sm-5" id="profile">
+            <img class="rounded-circle" src="https://static.vecteezy.com/system/resources/thumbnails/009/292/244/small/default-avatar-icon-of-social-media-user-vector.jpg">
+
+            <br>
+
+            <form>
+                <input type="file" class="form-control">
+                <br>
+                <div class="d-grid gap-3">
+                    <button type="button" class="btn btn-info btn-block" onclick="uploadpic()">Upload Photo</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="col-sm-7">
+            <h1><b>REGISTRATION FORM</b></h1>
+
+            <br>
+
+            <form>
+                <label>First Name</label>
+                <input type="text" id="fname" class="form-control">
+                <br>
+
+                <label>Last Name</label>
+                <input type="text" id="lname" class="form-control">
+                <br>
+
+                <div class="row">
+                    <div class="col-sm-2">
+                        <label>Age</label>
+                        <input type="number" class="form-control">
+                    </div>
+
+                    <div class="col-sm-10">
+                        <label>Contact Number</label>
+                        <input type="tel" class="form-control">
+                    </div>
+                </div>
+                <br>
+
+                    <label>Email Address</label>
+                    <input type="email" class="form-control">
+                <br>
+
+                    <label>Enter your username</label>
+                    <input type="text" class="form-control">
+                <br>
+
+                    <label>Enter your password</label>
+                    <input type="password" class="form-control">
+                <br>
+
+                    <input type="checkbox" class="form-check-input" id="agree" name="termsconditions" value="checked">
+                    <label class="form-check-label" for="agree">I accept the <b><u style="color: rgb(186, 156, 8);">Terms of Use and Privacy Policy</u></b></label>
+
+                <br><br><br>
+
+                <div class="d-grid gap-3">
+                    <button type="button" class="btn btn-info btn-block" onclick="create()"><b>CREATE MY ACCOUNT</b></button>
+                </div>
+                <br>
+
+                <div class="d-grid gap-3">
+                    <button type="button" class="btn btn-light btn-block" onclick="window.location.reload()"><b>CANCEL</b></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+function create(){
+    var x = document.getElementById("fname").value;
+    alert("Your account is succesfully registered");
+}
+
+function uploadpic(){
+    alert("Photo uploaded!");
+}
+</script>
+
+
+<footer class="text-center";s
+    
+   
+        <h5 class="mb-2">Franchesca Aaliyah Pangilinan | Grade 9–Topaz </h5>
+        <p class="mb-0">
+       
+    
+
+</footer>
+
+</body>
